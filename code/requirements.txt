@@ -1,0 +1,5 @@
+# Figure generation only; research solver dependencies stay in LoveDaisy/folds.
+numpy>=2.0,<3
+scipy>=1.14,<2
+matplotlib>=3.9,<4
+Pillow>=11,<14

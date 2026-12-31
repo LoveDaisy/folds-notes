@@ -1,0 +1,346 @@
+{
+  "importSnapshot": {
+    "kind": "local-only",
+    "commit": "21ad028fc7e31abc134fdc2a939843cdc8c6941b",
+    "description": "原本地研究快照的迁入记录；不是公开研究仓的可检出提交。importSourcePath 相对于该快照。"
+  },
+  "publicResearch": {
+    "repository": "https://github.com/LoveDaisy/folds",
+    "ref": "first-edition",
+    "description": "publicSourcePath 相对于此永久公开标签；null 表示该图仅在作者仓 img/ 保留，不在公开研究仓中。"
+  },
+  "assets": [
+    {
+      "file": "brain-cutaway.webp",
+      "importSourcePath": "web/story/media/stage3/brain-cutaway.webp",
+      "publicSourcePath": "web/story/media/stage3/brain-cutaway.webp",
+      "sha256": "bcea515342fe1917fa5b5d9f7138d1cbb2fd5a860df136db626d97d3e6d5f802",
+      "bytes": 63712,
+      "width": 1600,
+      "height": 1200,
+      "format": "WEBP"
+    },
+    {
+      "file": "brain-hero.webp",
+      "importSourcePath": "web/story/media/stage3/brain-hero.webp",
+      "publicSourcePath": "web/story/media/stage3/brain-hero.webp",
+      "sha256": "d45ef0179cf1a7788bf52821bc736bf2bd1d4f8928eb15efbf3525be2c69925a",
+      "bytes": 83812,
+      "width": 1600,
+      "height": 1200,
+      "format": "WEBP"
+    },
+    {
+      "file": "brain-thickness-matrix.webp",
+      "importSourcePath": "web/story/media/stage3/brain-thickness-matrix.webp",
+      "publicSourcePath": "web/story/media/stage3/brain-thickness-matrix.webp",
+      "sha256": "675459622e6c2e19c29a8f9a9de93e5d1fe6b5a7fcb1857b0d6c617735ccdd52",
+      "bytes": 93922,
+      "width": 2100,
+      "height": 840,
+      "format": "WEBP"
+    },
+    {
+      "file": "brain-top.webp",
+      "importSourcePath": "web/story/media/stage3/brain-top.webp",
+      "publicSourcePath": "web/story/media/stage3/brain-top.webp",
+      "sha256": "67c947426706d1de554b406e32ba74d68cd3d354c2fb9bab72e02112f27c6415",
+      "bytes": 58872,
+      "width": 1280,
+      "height": 960,
+      "format": "WEBP"
+    },
+    {
+      "file": "collision-compare.webp",
+      "importSourcePath": "web/story/media/stage1/collision-compare.webp",
+      "publicSourcePath": "web/story/media/stage1/collision-compare.webp",
+      "sha256": "e4e7d0c095469b0035f73182651e54e9ec716ff6aa66d2364ab9103d93d21f03",
+      "bytes": 105306,
+      "width": 1924,
+      "height": 840,
+      "format": "WEBP"
+    },
+    {
+      "file": "ep1_koch_wall.png",
+      "importSourcePath": "docs/series/assets/ep1_koch_wall.png",
+      "publicSourcePath": null,
+      "sha256": "fb704db5bcb365a6387f5298db80f619fb25881d848febf7295d97a92bacd828",
+      "bytes": 220421,
+      "width": 1803,
+      "height": 1265,
+      "format": "PNG"
+    },
+    {
+      "file": "ep1_paper_folds.png",
+      "importSourcePath": "docs/series/assets/ep1_paper_folds.png",
+      "publicSourcePath": null,
+      "sha256": "7faf5428760138603ec6da42ec2d3e40f5828e99cae38ad0b8bf3e7bb6c8e6d7",
+      "bytes": 180995,
+      "width": 1760,
+      "height": 1023,
+      "format": "PNG"
+    },
+    {
+      "file": "ep2_fork_grid.webp",
+      "importSourcePath": "docs/series/assets/ep2_fork_grid.webp",
+      "publicSourcePath": null,
+      "sha256": "4740636ecaaaba554d83446b1754bcf3d49a6ea601bed7ca2f7f9907c22fafb8",
+      "bytes": 112042,
+      "width": 2000,
+      "height": 960,
+      "format": "WEBP"
+    },
+    {
+      "file": "ep2_fork_sections.png",
+      "importSourcePath": "docs/series/assets/ep2_fork_sections.png",
+      "publicSourcePath": null,
+      "sha256": "bc4a7c692c418a91c96e360ab9608ca5e251791b4391bc66c74b972c9d3a5951",
+      "bytes": 345507,
+      "width": 1936,
+      "height": 1188,
+      "format": "PNG"
+    },
+    {
+      "file": "ep2_photocopier_wire.png",
+      "importSourcePath": "docs/series/assets/ep2_photocopier_wire.png",
+      "publicSourcePath": null,
+      "sha256": "24cfda2e2371dd9df31a0dad475c53d5c6f66381b353a0f12db7baa403c4c582",
+      "bytes": 339801,
+      "width": 1892,
+      "height": 1463,
+      "format": "PNG"
+    },
+    {
+      "file": "ep2_restarts.webp",
+      "importSourcePath": "docs/series/assets/ep2_restarts.webp",
+      "publicSourcePath": null,
+      "sha256": "c83bd01f5cc3af968d1c5722d0b1a03fd3e8fc46e2bb093d05268f3df4ecc38a",
+      "bytes": 91382,
+      "width": 1800,
+      "height": 720,
+      "format": "WEBP"
+    },
+    {
+      "file": "ep2_ring_reach.png",
+      "importSourcePath": "docs/series/assets/ep2_ring_reach.png",
+      "publicSourcePath": null,
+      "sha256": "218f795121767a6bef8f769214c6cfe8fe8057a05835f5ea32baa316b3ec88ec",
+      "bytes": 241950,
+      "width": 1870,
+      "height": 1067,
+      "format": "PNG"
+    },
+    {
+      "file": "ep2_seeds.webp",
+      "importSourcePath": "docs/series/assets/ep2_seeds.webp",
+      "publicSourcePath": null,
+      "sha256": "0292e2a38a43366f6ef74310049d1d69085d94843f6b3d27019e43a65f21e74e",
+      "bytes": 113260,
+      "width": 1800,
+      "height": 1420,
+      "format": "WEBP"
+    },
+    {
+      "file": "ep2_soft_core_photocopier.png",
+      "importSourcePath": "docs/series/assets/ep2_soft_core_photocopier.png",
+      "publicSourcePath": null,
+      "sha256": "8ad43a18dbe84c7a02ba91654b5be49676900edb47c0eda5a0282bcee573664f",
+      "bytes": 314498,
+      "width": 1848,
+      "height": 1056,
+      "format": "PNG"
+    },
+    {
+      "file": "ep3_refinement_detail.webp",
+      "importSourcePath": "docs/series/assets/ep3_refinement_detail.webp",
+      "publicSourcePath": null,
+      "sha256": "34b24d19dfba57c801b7dae669c24d2b87998f203a604d843b702c5294fe9e93",
+      "bytes": 66240,
+      "width": 1800,
+      "height": 860,
+      "format": "WEBP"
+    },
+    {
+      "file": "ep3_sampling_sine.png",
+      "importSourcePath": "docs/series/assets/ep3_sampling_sine.png",
+      "publicSourcePath": null,
+      "sha256": "7c9a0e6d890f0361d5a8a1a39b7a6e102032b615ed935d18c4a8b007b75f6452",
+      "bytes": 185031,
+      "width": 1760,
+      "height": 1111,
+      "format": "PNG"
+    },
+    {
+      "file": "ep4_brain_cubes.png",
+      "importSourcePath": "docs/series/assets/ep4_brain_cubes.png",
+      "publicSourcePath": null,
+      "sha256": "fd0e4e294da04a4736c4385ae28ed2d120f3ea2975d490fcb0290aee6af0552f",
+      "bytes": 290007,
+      "width": 1980,
+      "height": 1045,
+      "format": "PNG"
+    },
+    {
+      "file": "ep4_curvature_trio.webp",
+      "importSourcePath": "docs/series/assets/ep4_curvature_trio.webp",
+      "publicSourcePath": null,
+      "sha256": "88f2ab42fbfbceaa1b5b7ffc37e969cece3ae9b71b5192647ddc3b192f723558",
+      "bytes": 73630,
+      "width": 2100,
+      "height": 820,
+      "format": "WEBP"
+    },
+    {
+      "file": "ep4_hyperbolic_cloth.png",
+      "importSourcePath": "docs/series/assets/ep4_hyperbolic_cloth.png",
+      "publicSourcePath": null,
+      "sha256": "770bbb1d96452106358cf8ad647e554a90220d47eb266905425ab98a41341ede",
+      "bytes": 352790,
+      "width": 1936,
+      "height": 1067,
+      "format": "PNG"
+    },
+    {
+      "file": "ep4_orange_saddle.png",
+      "importSourcePath": "docs/series/assets/ep4_orange_saddle.png",
+      "publicSourcePath": null,
+      "sha256": "ca8185a8dc271e41a9099db93bd6d40c9db957f53aabb7375f9960e9c34d2672",
+      "bytes": 351443,
+      "width": 1980,
+      "height": 956,
+      "format": "PNG"
+    },
+    {
+      "file": "ep4_ring_ruler.png",
+      "importSourcePath": "docs/series/assets/ep4_ring_ruler.png",
+      "publicSourcePath": null,
+      "sha256": "343a1737da33f5e10a0a99e76f20e17f72f4027e0801c8ee08bea7d310f0ab76",
+      "bytes": 510257,
+      "width": 1936,
+      "height": 1111,
+      "format": "PNG"
+    },
+    {
+      "file": "photo_auricularia_wood_ear.jpg",
+      "importSourcePath": "docs/series/assets/photo_auricularia_wood_ear.jpg",
+      "publicSourcePath": null,
+      "sha256": "2e8533b171e25e077e558f12933589ba3114d739d6a9e38bcb5a6fd59a728bb5",
+      "bytes": 559931,
+      "width": 1600,
+      "height": 1067,
+      "format": "JPEG",
+      "credit": "README.md#cc-实拍"
+    },
+    {
+      "file": "photo_sparassis_crispa.jpg",
+      "importSourcePath": "docs/series/assets/photo_sparassis_crispa.jpg",
+      "publicSourcePath": null,
+      "sha256": "4a77adb1289f077029c7216e6287cec9d523c6d45455f04f852a47e675ea5629",
+      "bytes": 565922,
+      "width": 1600,
+      "height": 1067,
+      "format": "JPEG",
+      "credit": "README.md#cc-实拍"
+    },
+    {
+      "file": "sparassis-hero.webp",
+      "importSourcePath": "web/story/media/stage1/sparassis-hero.webp",
+      "publicSourcePath": "web/story/media/stage1/sparassis-hero.webp",
+      "sha256": "86cbf7bb0fce9729129539e0d7b8f5d9446076427b7371063ae9ef92be273ca5",
+      "bytes": 98428,
+      "width": 1600,
+      "height": 1200,
+      "format": "WEBP"
+    },
+    {
+      "file": "sparassis-split-wireframe.webp",
+      "importSourcePath": "web/story/media/stage1/sparassis-split-wireframe.webp",
+      "publicSourcePath": "web/story/media/stage1/sparassis-split-wireframe.webp",
+      "sha256": "d16f64333aa2e79a4df0a12f636f47fd7212be5ac0d4298708e1594a9df066e6",
+      "bytes": 262140,
+      "width": 1280,
+      "height": 960,
+      "format": "WEBP"
+    },
+    {
+      "file": "sparassis-top.webp",
+      "importSourcePath": "web/story/media/stage1/sparassis-top.webp",
+      "publicSourcePath": "web/story/media/stage1/sparassis-top.webp",
+      "sha256": "11404ca11501b08ff70ad021ef24cac352e5d6bd62f51c6e88c9c4f5e7ca6dad",
+      "bytes": 78646,
+      "width": 1280,
+      "height": 960,
+      "format": "WEBP"
+    },
+    {
+      "file": "walnut-cage-compare.webp",
+      "importSourcePath": "web/story/media/stage2/walnut-cage-compare.webp",
+      "publicSourcePath": "web/story/media/stage2/walnut-cage-compare.webp",
+      "sha256": "6e1485122018bd7752d1f31db520bf98ca8f88f47d56b96f9fe3b26c1d3c4c1a",
+      "bytes": 243888,
+      "width": 2200,
+      "height": 960,
+      "format": "WEBP"
+    },
+    {
+      "file": "walnut-in-shell-glass.webp",
+      "importSourcePath": "web/story/media/stage2/walnut-in-shell-glass.webp",
+      "publicSourcePath": "web/story/media/stage2/walnut-in-shell-glass.webp",
+      "sha256": "b63176a17c02fd2ebd3b6c4006a6dd0de2b54e1d3f4859e3aebc04c5f6da86bd",
+      "bytes": 188592,
+      "width": 1600,
+      "height": 1200,
+      "format": "WEBP"
+    },
+    {
+      "file": "walnut-in-shell-wood.webp",
+      "importSourcePath": "web/story/media/stage2/walnut-in-shell-wood.webp",
+      "publicSourcePath": "web/story/media/stage2/walnut-in-shell-wood.webp",
+      "sha256": "6b6f2ac7229ff408adbc4830bb57d9070d29af5a9119bc7cd9ce4701b4f62ed8",
+      "bytes": 185006,
+      "width": 1600,
+      "height": 1200,
+      "format": "WEBP"
+    },
+    {
+      "file": "walnut-thickness-compare.webp",
+      "importSourcePath": "web/story/media/stage2/walnut-thickness-compare.webp",
+      "publicSourcePath": "web/story/media/stage2/walnut-thickness-compare.webp",
+      "sha256": "8592abf090afd7c0cd6814925d59f02d81db4c1c0729ce68351e83770a239f21",
+      "bytes": 207048,
+      "width": 2200,
+      "height": 960,
+      "format": "WEBP"
+    },
+    {
+      "file": "walnut-top.webp",
+      "importSourcePath": "web/story/media/stage2/walnut-top.webp",
+      "publicSourcePath": "web/story/media/stage2/walnut-top.webp",
+      "sha256": "505cb245049748507a9e2a24d009b74244d88a3a6a6ba00ce0534f268ce7be37",
+      "bytes": 118082,
+      "width": 1280,
+      "height": 960,
+      "format": "WEBP"
+    },
+    {
+      "file": "wood-ear-backlit.webp",
+      "importSourcePath": "web/story/media/stage1/wood-ear-backlit.webp",
+      "publicSourcePath": "web/story/media/stage1/wood-ear-backlit.webp",
+      "sha256": "fa9ba0a99ee097fb1fcd2477571a17e5e87e366ad032b3e3148d2637a776f8de",
+      "bytes": 73170,
+      "width": 1280,
+      "height": 960,
+      "format": "WEBP"
+    },
+    {
+      "file": "wood-ear-hero.webp",
+      "importSourcePath": "web/story/media/stage1/wood-ear-hero.webp",
+      "publicSourcePath": "web/story/media/stage1/wood-ear-hero.webp",
+      "sha256": "d58582f1ef5cfa8ed50909edcd5c6029409a91496566fe77624bdf4cb6482a28",
+      "bytes": 122670,
+      "width": 1600,
+      "height": 1200,
+      "format": "WEBP"
+    }
+  ]
+}
