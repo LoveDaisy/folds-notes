@@ -19,7 +19,7 @@
 
 ## 链接与验收
 
-- 互动内容基址为 `https://lovedaisy.github.io/folds/`，`/web/…` 路径须拼接在 `/folds` 后。故事、玩具及研究浏览器使用 `/web/…?from=wonderloom#…`，片段对应真实章节或已实现的状态字段；视频直链 `/web/story/media/…/*.mp4`，不打包进本仓。
+- 互动内容基址为 `https://folds.wonderloom.space/`，`/web/…` 路径直接拼接在域名后，不带 `/folds/`。故事、玩具及研究浏览器使用 `/web/…?from=wonderloom#…`，片段对应真实章节或已实现的状态字段；视频直链 `/web/story/media/…/*.mp4`，不打包进本仓。
 - 研究文档使用 `https://github.com/LoveDaisy/folds/blob/first-edition/…`，NPZ 及外部研究图使用 `https://github.com/LoveDaisy/folds/raw/first-edition/…`，统一固定到永久公开标签 `first-edition`。不要把研究证据拷成第二份或把本机路径带进交付。`img/manifest.json` 的 `importSnapshot` 与 `importSourcePath` 仅记录本地迁入历史，不能用作公开仓检出指引；公开图源由 `publicResearch` 与 `publicSourcePath` 指定，`null` 表示公开研究仓不含该图，正式副本在本作者仓。
 - 修改后核对四篇全文、公式、章间跳转、33 张静图（含普通链接所指图）、四种视频、实验条件与 CC 署名。核验实图哈希、格式、尺寸与 LFS 指针；独立检出后重复检查。
 - 本机仅轻量验收脚本语法、帮助、少量制图与静态链接。完整科学及浏览器套件由 Owner 远端执行，未跑项如实列明。
