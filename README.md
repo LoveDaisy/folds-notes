@@ -11,7 +11,7 @@
 | 三 | [长到撞上自己](03-meeting-itself/长到撞上自己.md) | 正式稿 |
 | 四 | [把生长写成一把非欧尺子](04-non-euclidean-ruler/把生长写成一把非欧尺子.md) | 正式稿 |
 
-[故事画廊](https://lovedaisy.github.io/folds/web/story/?from=wonderloom#top)可以拖动比较核桃仁与大脑，观看短片；[实验台](https://lovedaisy.github.io/folds/web/grow/?from=wonderloom#scene=fork&compare=1&frame=5&trace=1)可以在同一材料位置比较宽带与窄边生长。正文的实验链接直达所讨论的条件；短片需要联网，静图与全文均在本仓。
+[故事画廊](https://folds.wonderloom.space/web/story/?from=wonderloom#top)可以拖动比较核桃仁与大脑，观看短片；[实验台](https://folds.wonderloom.space/web/grow/?from=wonderloom#scene=fork&compare=1&frame=5&trace=1)可以在同一材料位置比较宽带与窄边生长。正文的实验链接直达所讨论的条件；短片需要联网，静图与全文均在本仓。
 
 研究代码、模型合同和证据在独立的 [LoveDaisy/folds](https://github.com/LoveDaisy/folds) 仓库。可从[研究总览](https://github.com/LoveDaisy/folds/blob/first-edition/docs/ROUND2.md)、[自然现象资料](https://github.com/LoveDaisy/folds/blob/first-edition/docs/NATURE.md)继续阅读。文章引用的文档与数据固定到永久公开标签 `first-edition`；本仓的[资源清单](img/manifest.json)分别记录配图的本地迁入快照、公开图源与 SHA-256。
 
