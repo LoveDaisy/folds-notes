@@ -8,8 +8,8 @@
 
 | 本地文件 | 原图与来源页 | 摄影署名 | 许可与修改 |
 | --- | --- | --- | --- |
-| [photo_auricularia_wood_ear.jpg](photo_auricularia_wood_ear.jpg) | [枯枝上的黑木耳](https://commons.wikimedia.org/wiki/File:Echt_judasoor_%28Auricularia_auricula-judae%29_Familie_Auriculariaceae_op_een_dode_tak_03.jpg) | Dominicus Johannes Bergsma / Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)；沿用研究仓已缩放到 1600×1067 的 JPEG 副本，源图为 5184×3456。本次仅改路径，未再修改画面。 |
-| [photo_sparassis_crispa.jpg](photo_sparassis_crispa.jpg) | [松树脚下的绣球菌](https://commons.wikimedia.org/wiki/File:2025-11-04_D500-1685_Achim_Lammerts_Sparassis-crispa.jpg) | © Achim Lammerts (Syntaxys) / Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)；沿用研究仓已缩放到 1600×1067 的 JPEG 副本，源图为 5566×3710。本次仅改路径，未再修改画面。 |
+| [photo_auricularia_wood_ear.jpg](photo_auricularia_wood_ear.jpg) | [枯枝上的黑木耳](https://commons.wikimedia.org/wiki/File:Echt_judasoor_%28Auricularia_auricula-judae%29_Familie_Auriculariaceae_op_een_dode_tak_03.jpg) | Dominicus Johannes Bergsma / Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)；已缩放到 1600×1067 的 JPEG 副本，源图为 5184×3456。 |
+| [photo_sparassis_crispa.jpg](photo_sparassis_crispa.jpg) | [松树脚下的绣球菌](https://commons.wikimedia.org/wiki/File:2025-11-04_D500-1685_Achim_Lammerts_Sparassis-crispa.jpg) | © Achim Lammerts (Syntaxys) / Wikimedia Commons | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)；已缩放到 1600×1067 的 JPEG 副本，源图为 5566×3710。 |
 
 副本沿用研究仓既有文件字节，已无内嵌 EXIF/IPTC/XMP；摄影者、版权、来源和许可信息在本页及正文保留。再次分发请随图保留这些信息与修改说明。许可只适用于相应照片，不表示摄影者认可本系列的模型或结论。
 
